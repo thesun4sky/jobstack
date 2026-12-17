@@ -99,6 +99,8 @@ graph LR
 
 ## 설치
 
+로컬 설치(`git clone` · `./install.sh`)나 Claude Code 환경 없이 바로 서류를 점검해 보려면 [브라우저에서 /review 서류 통합 점검 바로 실행하기](https://socialistic.ai/ko/skill/jobstack-1a6c35?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink)에서 이력서·자소서·공고를 올려 확인할 수 있습니다(참고용 점검 진입점이며 서류 통과나 법적 판단을 보장하지 않습니다).
+
 ```bash
 git clone https://github.com/thesun4sky/jobstack.git
 cd jobstack
